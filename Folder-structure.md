@@ -7,12 +7,12 @@ So far:
 - scenes
 - - data
 - - - globals.js
-- - scene-#
-- - - scene-#.js
-- - - scene-#.html
-- - - scene-#.css
+- - `scene-#`
+- - - `scene-#.js`
+- - - `scene-#.html`
+- - - `scene-#.css`
 - themes
-- - ##themename##
+- - `##themename##`
 - - - frame.js
 - - - frame.html
 - - - frame.css
