@@ -1,3 +1,3 @@
-Projects
+## Projects
 
-[[Typescript migration]]
+1. [[Typescript migration]]
